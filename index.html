@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UCoin ($UC) | Next Generation Solana Token</title>
     <meta name="description" content="UCoin ($UC) - A community-powered Solana token. Fast, transparent, and decentralized. Join the revolution.">
+    <meta name="theme-color" content="#080a0f">
+    <link rel="icon" type="image/png" href="UCoin.png">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -406,18 +408,25 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js" defer></script>
 </head>
 <body>
     <div class="container">
         <!-- Header -->
-        <header>
+        <header class="site-nav">
             <div class="logo">
                 <i class="fas fa-coins"></i> UCoin
             </div>
-            <nav>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+                <span aria-hidden="true">☰</span>
+            </button>
+            <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
                 <a href="#features">Features</a>
                 <a href="#tokenomics">Tokenomics</a>
                 <a href="#roadmap">Roadmap</a>
+                <a href="about.html">About</a>
+                <a href="token.html">Token</a>
             </nav>
         </header>
 
@@ -429,10 +438,10 @@
             <p>
                 A community-powered Solana token focused on transparency, scarcity, and long-term trust.
                 <br>No hidden mechanics. No unnecessary complexity.
-                <br>Just a simple token with a fixed supply and real utility.
+                <br>Just a simple token with a published supply and a community-led roadmap.
             </p>
             <div class="buttons">
-                <a class="btn btn-primary" href="https://jup.ag" target="_blank">
+                <a class="btn btn-primary" href="https://jup.ag" target="_blank" rel="noopener noreferrer">
                     <i class="fas fa-shopping-cart"></i> Buy $UC on Jupiter
                 </a>
                 <a class="btn btn-secondary" href="#features">
@@ -451,9 +460,9 @@
                     <p>Built around community participation and complete transparency. Your voice matters in UCoin's future.</p>
                 </div>
                 <div class="card">
-                    <i class="fas fa-lock"></i>
+                    <i class="fas fa-coins"></i>
                     <h3>Fixed Supply</h3>
-                    <p>Only 1,000,000 UCoin tokens will ever exist. Built-in scarcity ensures long-term value.</p>
+                    <p>The published token supply is 1,000,000 $UC. Check the on-chain details before making a decision.</p>
                 </div>
                 <div class="card">
                     <i class="fas fa-bolt"></i>
@@ -461,19 +470,19 @@
                     <p>Powered by Solana blockchain. Enjoy fast transactions and extremely low fees.</p>
                 </div>
                 <div class="card">
-                    <i class="fas fa-shield-alt"></i>
-                    <h3>Secure & Audited</h3>
-                    <p>Smart contract audited and verified. 100% transparency in code and operations.</p>
+                    <i class="fas fa-eye"></i>
+                    <h3>On-chain Details</h3>
+                    <p>Review the token address and activity on Solana explorers before interacting with the project.</p>
                 </div>
                 <div class="card">
                     <i class="fas fa-chart-line"></i>
-                    <h3>Real Utility</h3>
-                    <p>Governance token with real use cases in the ecosystem. Not just a speculative asset.</p>
+                    <h3>Community Led</h3>
+                    <p>Follow the project's public channels for updates and community discussions.</p>
                 </div>
                 <div class="card">
-                    <i class="fas fa-hands-helping"></i>
-                    <h3>Fair Launch</h3>
-                    <p>Equal opportunity for all community members. No pre-mine, no hidden allocations.</p>
+                    <i class="fas fa-link"></i>
+                    <h3>Solana Network</h3>
+                    <p>UCoin is presented as a Solana token. Always verify the network and token address.</p>
                 </div>
             </div>
         </section>
@@ -557,13 +566,12 @@
                 Be part of the UCoin revolution. Follow us on social media and stay updated with the latest news.
             </p>
             <div class="social-links">
-                <a href="#" title="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
-                <a href="#" title="Discord" target="_blank"><i class="fab fa-discord"></i></a>
-                <a href="#" title="Telegram" target="_blank"><i class="fab fa-telegram"></i></a>
-                <a href="#" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/UCoin_live" title="X" aria-label="Follow UCoin on X" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://t.me/UCoin_live" title="Telegram" aria-label="Join UCoin on Telegram" target="_blank" rel="noopener noreferrer"><i class="fab fa-telegram"></i></a>
+                <a href="https://instagram.com/UCoin_live" title="Instagram" aria-label="Follow UCoin on Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
             </div>
             <div class="buttons" style="margin-top: 50px;">
-                <a class="btn btn-primary" href="https://jup.ag" target="_blank">
+                <a class="btn btn-primary" href="https://jup.ag" target="_blank" rel="noopener noreferrer">
                     <i class="fas fa-rocket"></i> Buy $UC Now
                 </a>
             </div>
@@ -574,9 +582,9 @@
             <p><strong>© 2026 UCoin ($UC)</strong></p>
             <p>Built on Solana Blockchain | Community Powered</p>
             <div class="footer-links">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-                <a href="#">Contact</a>
+                <a href="about.html">About</a>
+                <a href="token.html">Token details</a>
+                <a href="https://t.me/UCoin_live" target="_blank" rel="noopener noreferrer">Contact</a>
             </div>
             <p style="margin-top: 30px; font-size: 12px; color: #666;">
                 Disclaimer: This is a community token. Do your own research before investing.

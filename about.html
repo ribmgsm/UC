@@ -15,10 +15,11 @@
     <meta name="twitter:title" content="About UCoin | The Standard on Solana">
     <meta name="twitter:description" content="Learn what makes UCoin unique. Fair launch, contract renounced, true scarcity.">
     <meta name="twitter:image" content="https://uc-pearl.vercel.app/UCoin.png">
-    <meta name="theme-color" content="#FFD700">
+    <meta name="theme-color" content="#080a0f">
 
-    <link rel="icon" type="image/png" href="https://uc-pearl.vercel.app/UCoin.png">
+    <link rel="icon" type="image/png" href="UCoin.png">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="site.js" defer></script>
 
     <style>
         :root {
@@ -255,11 +256,15 @@
             .ca-text { font-size: 12px;}
         }
     </style>
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <nav>
+    <nav class="site-nav">
         <a href="index.html" class="nav-logo">UCoin</a>
-        <div class="nav-links">
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+            <span aria-hidden="true">☰</span>
+        </button>
+        <div class="nav-links" id="primary-navigation">
             <a href="index.html">Home</a>
             <a href="about.html" class="active">About</a>
             <a href="token.html">Token</a>
@@ -270,14 +275,14 @@
       <div class="container">
         <div class="section">
             <h2>I. WHAT IS UCOIN?</h2>
-            <h3>The Standard on Solana.</h3>
-            <p>UCoin is a <span class="highlight">community-driven</span> token built on the Solana blockchain, engineered to capture and preserve value over time. Designed with a true fair-launch model and zero hidden advantages. 🚀</p>
+            <h3>A community token on Solana.</h3>
+            <p>UCoin is presented as a <span class="highlight">community-driven</span> token built on the Solana blockchain. Review its on-chain details and project updates to understand how it works. 🚀</p>
         </div>
 
         <div class="section">
             <h2>II. THE CORE IDEA</h2>
-            <h3>Logic Over Hype.</h3>
-            <p>We focus on <span class="highlight">Fixed Execution</span>. By renouncing mint authority and verifying the contract from day one, we’ve ensured the rules can never be altered. No hidden mints. No rug pulls. No contract changes. What you see is what you get.</p>
+            <h3>Verify before interacting.</h3>
+            <p>Token authorities and contract settings determine which changes are possible. Check the mint address and its on-chain authorities using a trusted Solana explorer before interacting.</p>
         </div>
 
         <div class="section">
@@ -288,47 +293,30 @@
 
         <div class="section">
             <h2>IV. TAKE ACTION</h2>
-            <h3>Secure your position.</h3>
-            <div class="ca-box" onclick="copyCA()">
+            <h3>Verify the token address.</h3>
+            <div class="ca-box">
                 <span class="ca-text" id="ca-val">Gt92GsKA2TBudXo7uvfZsqMYu9tWHoMw21i4wRE2xszt</span>
-                <button class="copy-btn" type="button">COPY CA</button>
+                <button class="copy-btn" type="button" data-copy-address="Gt92GsKA2TBudXo7uvfZsqMYu9tWHoMw21i4wRE2xszt" data-copy-label="Copy CA">COPY CA</button>
             </div>
 
             <div class="action-list">
-                <a href="https://jup.ag/swap/SOL-Gt92GsKA2TBudXo7uvfZsqMYu9tWHoMw21i4wRE2xszt" target="_blank" class="btn btn-buy">BUY ON JUPITER</a>
-                <a href="https://x.com/UCoin_live" target="_blank" class="btn btn-social">FOLLOW ON X</a>
-                <a href="https://t.me/UCoin_live" target="_blank" class="btn btn-social">JOIN TELEGRAM</a>
-                <a href="https://instagram.com/UCoin_live" target="_blank" class="btn btn-social">INSTAGRAM</a>
+                <a href="https://jup.ag/swap/SOL-Gt92GsKA2TBudXo7uvfZsqMYu9tWHoMw21i4wRE2xszt" target="_blank" rel="noopener noreferrer" class="btn btn-buy">BUY ON JUPITER</a>
+                <a href="https://x.com/UCoin_live" target="_blank" rel="noopener noreferrer" class="btn btn-social">FOLLOW ON X</a>
+                <a href="https://t.me/UCoin_live" target="_blank" rel="noopener noreferrer" class="btn btn-social">JOIN TELEGRAM</a>
+                <a href="https://instagram.com/UCoin_live" target="_blank" rel="noopener noreferrer" class="btn btn-social">INSTAGRAM</a>
             </div>
         </div>
       </div>
     </main>
     <footer>
         <div class="f-socials">
-            <a href="https://t.me/ucoin_live" target="_blank">📱 TELEGRAM</a>
-            <a href="https://x.com/UCoin_live" target="_blank">𝕏 TWITTER</a>
-            <a href="https://www.instagram.com/ucoin_live" target="_blank">📸 INSTAGRAM</a>
+            <a href="https://t.me/ucoin_live" target="_blank" rel="noopener noreferrer">📱 TELEGRAM</a>
+            <a href="https://x.com/UCoin_live" target="_blank" rel="noopener noreferrer">𝕏 TWITTER</a>
+            <a href="https://www.instagram.com/ucoin_live" target="_blank" rel="noopener noreferrer">📸 INSTAGRAM</a>
         </div>
         <div class="copy-text">
             EST. 2026 • BUILT ON SOLANA 🚀
         </div>
     </footer>
-    <script>
-      function copyCA() {
-          const text = document.getElementById('ca-val').innerText.trim();
-          navigator.clipboard.writeText(text);
-          const btn = document.querySelector('.copy-btn');
-          btn.innerText = "COPIED!";
-          showToast(\"Contract Address Copied!\");
-          setTimeout(()=>{ btn.innerText = \"COPY CA\" }, 2100);
-      }
-      function showToast(msg) {
-          const toast = document.createElement('div');
-          toast.className = 'toast';
-          toast.innerText = msg;
-          document.body.appendChild(toast);
-          setTimeout(()=>toast.remove(),1800);
-      }
-    </script>
 </body>
 </html>
